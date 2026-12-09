@@ -70,7 +70,7 @@ After diagnosing why the baseline fell short, I raised Validation accuracy from 
 | Item | Details |
 |---|---|
 | Type | Personal project (solo) — data checks · experiment design · service verification · error analysis · documentation |
-| Period | 2026-11-04 \~ 11-05 |
+| Period | 2026-09 \~ 2026-10 |
 | Outcome | Served model E3 · live tests 27 / 27 PASS · 9 technical reports |
 
 <details>
